@@ -1,0 +1,7 @@
+torch>=2.5.0
+transformers>=4.56.0
+accelerate
+huggingface-hub
+qwen-vl-utils
+numpy
+tiktoken
