@@ -23,13 +23,14 @@ ComfyUI custom nodes for **Hunyuan PromptEnhancer** - Enhance your text-to-image
 
 ### ⚠️ Important: Install flash-attn (Required for Image-to-Image)
 
+> **Note**: This is not required for Text-to-Image Prompt Enhancement (7B).
+
 The **Image-to-Image Prompt Enhancer** node requires `flash-attn`. Install it first:
 
 ```bash
 pip install flash-attn --no-build-isolation
 ```
 
-> **Note**: This requires CUDA and may take 5-10 minutes to compile. Make sure you have a compatible PyTorch and CUDA setup.
 
 ---
 
@@ -220,7 +221,7 @@ including camera settings, lighting, composition, and style."""
 
 **Solution:**
 - Check your internet connection
-- Check HuggingFace Authentication (if required `hf auth login` or `huggingface-cli login`)
+- Check HuggingFace Authentication (`hf auth login` or `huggingface-cli login`)
 - Ensure you have enough disk space (7B model needs ~15GB free)
 - Try manual download using `huggingface-cli` (see Manual Download section)
 
@@ -293,7 +294,7 @@ This project is licensed under the Tencent Hunyuan Community License Agreement -
 
 ## ⭐ Star History
 
-If you find this project useful, please consider giving it a star! ⭐
+[![Star History Chart](https://api.star-history.com/svg?repos=ryan-seungyong-lee/ComfyUI-PromptEnhancer&type=Date)](https://www.star-history.com/#ryan-seungyong-lee/ComfyUI-PromptEnhancer&Date)
 
 ---
 
